@@ -16,6 +16,6 @@ Sin embargo, se observó que esta información no resultaba ser lo suficiente pr
 
 ![image](https://github.com/MARIAMCAA/Robotics/assets/149572556/7ab0a924-7ebe-41a4-9a43-b236ad6737c6)
 
-Después, se ha evaluado la relación entre este punto y el centro de la imagen con el objetivo de desarrollar un controlador proporciona-derivativo (PD) para definir la velocidad radial del coche.
+Después, se ha evaluado la relación entre este punto y el centro de la imagen con el objetivo de desarrollar un controlador proporcional-derivativo (PD) para definir la velocidad radial del coche.
 Por último, la velocidad lineal se ha regulado mediante un controlador proporcional, el cual tiene en cuenta la naturaleza de la trayectoria del vehículo; recta o curva.
 
