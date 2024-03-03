@@ -17,5 +17,11 @@ Sin embargo, se observó que esta información no resultaba ser lo suficiente pr
 ![image](https://github.com/MARIAMCAA/Robotics/assets/149572556/7ab0a924-7ebe-41a4-9a43-b236ad6737c6)
 
 Después, se ha evaluado la relación entre este punto y el centro de la imagen con el objetivo de desarrollar un controlador proporcional-derivativo (PD) para definir la velocidad radial del coche.
-Por último, la velocidad lineal se ha regulado mediante un controlador proporcional, el cual tiene en cuenta la naturaleza de la trayectoria del vehículo; recta o curva.
+Por último, la velocidad lineal se ha regulado mediante un controlador proporcional, el cual tiene en cuenta la naturaleza de la trayectoria del vehículo; recta o curva. 
+Se debe de reconocer que la velocidad lineal es prácticamente constante debido al rendimiento del ordenador utilizado para el desarrollo de esta práctica. Además, se ha utilizado el sistema operativo Windows en lugar de Linux. A medida que se aumentaba la velocidad lineal, se observó que el equipo no avanzaba y perdía la estabilidad aunque se ajustaran detenidamente las constantes de los controladores empleados.
+"https://youtu.be/01QMT48PjY8"
+
+Finalmente, se logra completar exitosamente el circuito en aproximadamente 3 minutos, en el siguiente enlace se muestra una captura del mismo desde otro ordenador. Cabe destacar que el video se ha acelerado con el objetivo de simular la respuesta del simulador utilizado.
+En relación a los valores del simulador, se obtiene un rendimiento de los frames por segundo muy bajo junto al valor del tiempo real, el cual tiene la mitad de su valor máximo. Estas limitaciones se deben al uso de un hardware insuficiente.
+
 
