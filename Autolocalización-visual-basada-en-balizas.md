@@ -8,12 +8,9 @@ Para la realización de este ejercicio, se ha utilizado la cámara del dispositi
 ## Solución
 ### 1. Calibración de la cámara
 En primer lugar, se ha calibrado la cámara utilizada en el ejercicio para determinar sus parámetros extrínsecos e intrínsecos. Este proceso se ha realizado mediante el uso de una plantilla de un tablero de ajedrez ( 8x5 vértices y tamaño 45mm). La calibración se ha desarrollado sobre una secuencia compuesta por 10 imágenes del tablero, tomadas desde distintos ángulos. Las imágenes tiene un formato _jpg_ y cuentan con una resolución de 720 x 1600 píxeles.
-
-![image](https://github.com/MARIAMCAA/Robotics/assets/149572556/763bbf81-60e7-4d1e-93e1-ede860874262)
-
 La calibración de la cámara se ha realizado a partir de la biblioteca OpenCV. Inicialmente, se ha detectado automáticamente el patrón de calibración utilizado mediante la función _findChessboardCorner()_, obteniendo la localización de las esquinas del tablero. Despues, se ha calibrado la cámara con dichos puntos a partir de la función _calibrateCamera()_.
 
-![image](https://github.com/MARIAMCAA/Robotics/assets/149572556/97b02263-bd74-48b9-9252-668b4c573cab)
+![image](https://github.com/MARIAMCAA/Robotics/assets/149572556/fbe578ae-88ed-4ac8-94a8-e5ab6896d892)
 
 ### 2. Detección del marcador Aruco 
 En este ejercicio, se han utilizado balizas visuales pasivas de Aruco, las cuales destacan por su capacidad para proporcionar una señalización visual clara gracias a su composición de cuadrados blancos y negros.
@@ -27,9 +24,14 @@ Para extraer la información de la posición y orientación de la cámara con re
 
 ![image](https://github.com/MARIAMCAA/Robotics/assets/149572556/4a09e8cb-31ca-4687-b630-73397601cf79)
 
+### 3. Representación 3D
+Finalmente, se muestra la representación 3D de la cámara con respecto al marcador detectado mediante la biblioteca matplotlib. Además, se ha trazado la trayectoria de la cámara durante la grabación en vivo. A continuación, se presentan algunas imágenes de dicha representación.
+
+![image](https://github.com/MARIAMCAA/Robotics/assets/149572556/be7a19e8-8939-43ff-bfd2-115c3b17bf94)
 
 
+Sin embargo, para visualizar la localización en tiempo real, se proporciona el siguiente enlace,"https://www.youtube.com/watch?v=gG_-MzuhcRU".
 
-
-
+## Conclusión
+Los resultados obtenidos permiten la autolocalización a partir de balizas de ArUcO. No obstante, se observan algunos breves periodos de espera, los cuales se atribuyen a la tasa de refresco y comunicación entre los frames de la cámara web utilizada.
 
