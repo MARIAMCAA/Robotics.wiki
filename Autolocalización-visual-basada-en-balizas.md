@@ -7,6 +7,29 @@ Para la realización de este ejercicio, se ha utilizado la cámara del dispositi
 
 ## Solución
 ### 1. Calibración de la cámara
-En primer lugar, se ha calibrado la cámara utilizada en el ejercicio para determinar sus parámetros extrínsecos e intrínsecos. Este proceso se ha realizado mediante el uso de una plantilla de un tablero de ajedrez ( 8x5 vértices y tamaño 45mm). La calibración se ha desarrollado sobre una secuencia compuesta por 10 imágenes del tablero, tomadas desde distintos ángulos. Las imágenes tiene un formato .jpg y cuentan con una resolución de 720 x 1600 píxeles.
+En primer lugar, se ha calibrado la cámara utilizada en el ejercicio para determinar sus parámetros extrínsecos e intrínsecos. Este proceso se ha realizado mediante el uso de una plantilla de un tablero de ajedrez ( 8x5 vértices y tamaño 45mm). La calibración se ha desarrollado sobre una secuencia compuesta por 10 imágenes del tablero, tomadas desde distintos ángulos. Las imágenes tiene un formato _jpg_ y cuentan con una resolución de 720 x 1600 píxeles.
 
 ![image](https://github.com/MARIAMCAA/Robotics/assets/149572556/763bbf81-60e7-4d1e-93e1-ede860874262)
+
+La calibración de la cámara se ha realizado a partir de la biblioteca OpenCV. Inicialmente, se ha detectado automáticamente el patrón de calibración utilizado mediante la función _findChessboardCorner()_, obteniendo la localización de las esquinas del tablero. Despues, se ha calibrado la cámara con dichos puntos a partir de la función _calibrateCamera()_.
+
+![image](https://github.com/MARIAMCAA/Robotics/assets/149572556/97b02263-bd74-48b9-9252-668b4c573cab)
+
+### 2. Detección del marcador Aruco 
+En este ejercicio, se han utilizado balizas visuales pasivas de Aruco, las cuales destacan por su capacidad para proporcionar una señalización visual clara gracias a su composición de cuadrados blancos y negros.
+Para generar el marcador, se ha empleado la herramienta Online de ArUcO Markers Generator. En concreto, se ha seleccionado el marcador con identificación 0 del diccionario 4x4.
+Para su detección, se han utilizado las funciones del módulo de ArUcO de OpenCV, _detectMarkers()_ y _drawDetectedMarkers()_.
+
+![image](https://github.com/MARIAMCAA/Robotics/assets/149572556/ea764241-29eb-4993-afcf-92abab644f89)
+
+### 3. Localización de la baliza 
+Para extraer la información de la posición y orientación de la cámara con respecto a la baliza detectada, se ha empleado la técnica Perspective-n-Point de OpenCV, _solvePnp()_. A partir de los parámetros de la calibración de la cámara, los puntos de referencia en 3D del marcador y las esquinas obtenidas en la detección de la baliza, se obtienen los vectores de rotación y traslación en la escena.
+
+![image](https://github.com/MARIAMCAA/Robotics/assets/149572556/4a09e8cb-31ca-4687-b630-73397601cf79)
+
+
+
+
+
+
+
