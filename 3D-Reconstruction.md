@@ -30,6 +30,8 @@ Finalmente, se procede a la representación tridimensional. Para ello, se necesi
 Para llevar a cabo este proceso, se ha empleado el algoritmo de Dima, C. ([csd@cmu.edu](mailto:csd@cmu.edu)). a simple conversion to MATLAB of the C code posted by Paul Bourkef. (linelineintersect.m)
 Recuperado de https://paulbourke.net/geometry/pointlineplane/
 
+## Conclusión
+La reconstrucción obtenida se puede observar en el siguiente enlace:"https://youtu.be/4Iyq0WoN5Tk"
 
 
 
